@@ -1,0 +1,11 @@
+rag-system/
+│
+├── app.py
+├── ingestion.py
+├── retrieval.py
+├── llm.py
+├── data/
+│   ├── sample.pdf
+│   ├── sample.csv
+├── vector_store/
+└── requirements.txt
